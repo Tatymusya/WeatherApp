@@ -1,0 +1,15 @@
+.app-main {
+
+    @container (inline-size <= 51.25rem) {
+        grid-area: 2 / 1 / 3 / 3;
+    }
+
+    @container (inline-size > 51.25rem) {
+        grid-area: 2 / 1 / 3 / 2;
+        padding-inline-start: 2rem;
+    }
+
+    @container (inline-size > 80rem) {
+        inline-size: 100%;
+    }
+}

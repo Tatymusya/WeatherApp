@@ -1,0 +1,14 @@
+.app {
+    container-type: inline-size;
+    background-image: image-set(
+        "../../images/backgrounds/partly-cloudy-bg.jpg" 1x
+    );
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: 0 18%;
+    background-attachment: fixed;
+    block-size: 100dvh;
+    min-block-size: max-content;
+    color: var(--white-smoke-color);
+
+}

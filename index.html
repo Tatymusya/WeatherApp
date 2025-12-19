@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="ru">
+    <head>
+        <title>WheatherApp 1</title>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width" />
+        <meta name="description" content="WheatherApp 1">
+        <meta
+          name="keywords"
+          content="WheatherApp 1, прогноз погоды, прогноз погоды на неделю"
+        >
+        <link rel="stylesheet" type="text/css" href="css/styles.css">
+        <link rel="apple-touch-icon" sizes="180x180" href="images/favicon/apple-touch-icon.png">
+        <link rel="icon" type="image/png" sizes="32x32" href="images/favicon/favicon-32x32.png">
+        <link rel="icon" type="image/png" sizes="16x16" href="images/favicon/favicon-16x16.png">
+        <link rel="manifest" href="/site.webmanifest">
+    </head>
+    <body class="app">
+        <div class="app-container">
+            <header class="app-header">
+                <a class="app-logo" href="/">
+                    <span class="visually-hidden">Узнайте прогноз погоды на сегодня</span>
+                    <img src="images/logo/Logo-default.svg" alt="">
+                </a>
+                <search class="app-search">
+                    <form class="app-search-form" action="/" method="get" id="search">
+                        <input class="app-search-form__field" type="search" id="searchField" name="search" placeholder="Поиск по городу">
+                        <button class="app-search-form__button" type="submit" aria-label="Поиск">
+                            <svg width="24" height="24" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" version="1.1" preserveAspectRatio="xMinYMin">
+                                <use xlink:href="#icon-search"></use>
+                            </svg>
+                        </button>
+                    </form>
+                </search>
+            </header>
+            <main class="app-main">
+                <section>
+                    <h1 class="visually-hidden">Прогноз погоды на сегодня</h1>
+                    <div class="app-weather-forecast">
+                        <header>
+                            <strong class="app-weather-forecast__location">Москва</strong>
+                            <span class="app-weather-forecast__date">Суббота, 06 января</span>
+                            <span class="app-weather-forecast__time">12:23</span>
+                        </header>
+                        
+                        <strong class="app-weather-forecast__temperature">-7&deg;</strong>
+                        <footer>
+                            <span class="app-weather-forecast__number-of-clouds app-weather-forecast__number-of-clouds--cloudy">
+                                Облачно
+                            </span>
+                            <span class="app-weather-forecast__feels-like">Ощущается как -11°</span>
+                        </footer>
+                        
+                    </div>
+                </section>
+            </main>
+            <aside class="app-aside">
+                <ul class="app-cards" role="list">
+                    <li class="app-cards__item">1</li>
+                    <li class="app-cards__item">2</li>
+                    <li class="app-cards__item">3</li>
+                    <li class="app-cards__item">4</li>
+                    <li class="app-cards__item">5</li>
+                    <li class="app-cards__item">6</li>
+                </ul>
+            </aside>
+            <div class="app-slider">Slider</div>
+            <footer class="app-footer">footer</footer>
+        </div>
+        <svg display="none">
+            <defs>
+                <g id="icon-search">
+                    <g xmlns="http://www.w3.org/2000/svg" clip-path="url(#clip0_1_647)"><path d="M18.031 16.617L22.314 20.899L20.899 22.314L16.617 18.031C15.0237 19.3082 13.042 20.0029 11 20C6.032 20 2 15.968 2 11C2 6.032 6.032 2 11 2C15.968 2 20 6.032 20 11C20.0029 13.042 19.3082 15.0237 18.031 16.617ZM16.025 15.875C17.2941 14.5699 18.0029 12.8204 18 11C18 7.132 14.867 4 11 4C7.132 4 4 7.132 4 11C4 14.867 7.132 18 11 18C12.8204 18.0029 14.5699 17.2941 15.875 16.025L16.025 15.875Z"/></g><defs xmlns="http://www.w3.org/2000/svg"><clipPath id="clip0_1_647"><path fill="white" d="M0 0H24V24H0z"/></clipPath></defs>
+                </g>
+            </defs>
+        </svg>
+    </body>
+</html>

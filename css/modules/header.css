@@ -1,0 +1,19 @@
+.app-header {
+    grid-area: 1 / 1 / 2 / 3;
+    display: flex;
+    block-size: 7rem;
+    justify-content: space-between;
+    align-items: center;
+
+    @container (inline-size <= 51.25rem) {
+        flex-direction: column;
+        padding-block-start: 1.5rem;
+        padding-inline: 1rem;
+    }
+
+    @container (inline-size > 51.25rem) {
+        padding-block-start: 2rem;
+        padding-inline: 2rem;
+    }
+
+}

@@ -1,0 +1,16 @@
+.app-aside {
+
+    @container (inline-size <= 51.25rem) {
+        grid-area: 3 / 1 / 4 / 3;
+        margin-inline: 1rem;
+    }
+
+    @container (inline-size > 51.25rem) {
+        grid-area: 2 / 2 / 3 / 3;
+        inline-size: 39.54cqw;
+    }
+
+    @container (inline-size > 80rem) {
+        inline-size: 31.625rem;
+    }
+}

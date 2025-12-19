@@ -1,0 +1,43 @@
+.app-weather-forecast {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-block-size: 25.5rem;
+    justify-content: space-between;
+
+    .app-weather-forecast__location {
+        font-size: 1.5rem;
+        font-weight: 700;
+        display: block;
+        text-align: center;
+        line-height: 2rem;
+    }
+
+    .app-weather-forecast__date,
+    .app-weather-forecast__time,
+    .app-weather-forecast__number-of-clouds,
+    .app-weather-forecast__feels-like {
+        font-weight: 400;
+        display: block;
+        text-align: center;
+        line-height: 1.5rem;
+    }
+
+    .app-weather-forecast__number-of-clouds {
+        &.app-weather-forecast__number-of-clouds--cloudy::before {
+            content: '';
+            block-size: 1.5rem;
+            inline-size: 1.5rem;
+            display: inline-block;
+            background-image: url('../../../images/icons/clouds.svg');
+            background-size: cover;
+            transform: translateY(0.3rem);
+        }
+    }
+
+    .app-weather-forecast__temperature {
+        font-size: 7rem;
+        font-weight: 700;
+    }
+
+}

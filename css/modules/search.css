@@ -1,0 +1,14 @@
+.app-search {
+
+    @container (inline-size <= 51.25rem) {
+        margin-block: 1rem;
+    }
+
+    @container (inline-size > 51.25rem) {
+        inline-size: 39.54cqw;
+    }
+
+    @container (inline-size > 80rem) {
+        inline-size: 31.625rem;
+    }
+}

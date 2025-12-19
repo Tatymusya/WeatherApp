@@ -1,0 +1,18 @@
+:root {
+  /* BASE COLOR */
+  --white-color: hsl(0, 0%, 100%);
+  --white-smoke-color: hsla(0, 5%, 96%, 1); 
+  --smokey-grey-color: hsla(0, 0%, 44%, 1); 
+  --davy-grey-color: hsl(0, 0%, 33%);
+
+  /* FONT */
+  --font-size-base: 1.25rem; 
+  --font-family-base: "Raleway";
+  --font-color-base: var(--white-smoke-color);
+
+  /* BG */
+  --bg-color-app: var(--smokey-grey-color);
+
+  /* BORDER */
+  --border-radius-default: 0.5rem;
+}

@@ -1,0 +1,18 @@
+.app-cards {
+    display: flex;
+    gap: 1rem;
+    justify-content:space-between;
+    flex-wrap: wrap;
+
+    .app-cards__item {
+        background-color: hsl(from var(--white-smoke-color) h s l / 0.4);
+        flex-grow: 1;
+        flex-shrink: 0;
+        padding-block: 1rem;
+        padding-inline: 1rem;
+        flex-basis: 9.87rem;
+        border-radius: var(--border-radius-default);
+        min-block-size: 12.25rem;
+    }
+
+}

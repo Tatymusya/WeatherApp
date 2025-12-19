@@ -1,0 +1,57 @@
+.app-search-form {
+    display: flex;
+    flex-wrap: nowrap;
+
+    .app-search-form__field {
+        inline-size: 100%;
+        color: var(--smokey-grey-color);
+        block-size: 3rem;
+        background-color: hsl(from var(--white-smoke-color) h s l / 0.4);
+        padding-inline: 1rem;
+        padding-block: 1rem;
+        border: none;
+        border-start-start-radius: var(--border-radius-default);
+        border-end-start-radius: var(--border-radius-default);
+        transition: background-color  0.1s linear;
+    }
+
+    .app-search-form__button {
+        background-color: hsl(from var(--white-smoke-color) h s l / 0.4);
+        border-start-end-radius: var(--border-radius-default);
+        border-end-end-radius: var(--border-radius-default);
+        border: none;
+        padding-inline: 1rem;
+        padding-block-start: 0.4rem;
+        transition: background-color  0.1s linear;
+
+        & svg use {
+            fill: var(--davy-grey-color);
+        }
+    }
+
+    &:focus-within .app-search-form__field,
+    &:focus-within .app-search-form__button {
+        border: none;
+        outline: none;
+        background-color: var(--white-smoke-color);
+    }
+
+    .app-search-form__field::-webkit-search-cancel-button {
+        -webkit-appearance: none;
+        cursor: pointer;
+        height: 1.25rem;
+        width: 1.25rem;
+        background-image: url("../../../images/icons/cancel.svg");
+        background-size: cover;
+    }
+
+    .app-search-form__field:-webkit-autofill,
+    .app-search-form__field:-webkit-autofill:hover, 
+    .app-search-form__field:-webkit-autofill:focus,
+    .app-search-form__field:-webkit-autofill + .app-search-form__button,
+    .app-search-form__field:-webkit-autofill:hover + .app-search-form__button,
+    .app-search-form__field:-webkit-autofill:focus + .app-search-form__button {
+        transition: background-color 5000s ease-in-out 0s;
+        background-color: var(--white-smoke-color);
+    }
+}

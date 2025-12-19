@@ -1,0 +1,26 @@
+.app-container {
+    display: grid;
+    grid-template-rows: 7rem auto;
+    grid-template-columns: auto calc(39.54cqw + 2rem);
+    gap: 2rem;
+    block-size: calc(100dvh - (2rem * 2));
+    min-block-size: max-content;
+    background-color: hsl(from var(--smokey-grey-color) h s l / 0.1);
+    backdrop-filter: blur(22px); 
+    border-radius: var(--border-radius-default);
+    
+    @container (inline-size <= 51.25rem) {
+        margin-inline: 1rem;
+        margin-block: 1rem;
+    }
+
+    @container (inline-size > 51.25rem) {
+        margin-inline: 5rem;
+        margin-block: 2rem;
+    }
+
+    @container (inline-size > 80rem) {
+        margin-inline: max(5rem, calc(50vw - 40rem));
+        grid-template-columns: 1fr calc(31.625rem + 2rem);
+    }
+}

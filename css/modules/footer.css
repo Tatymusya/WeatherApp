@@ -1,0 +1,8 @@
+.app-footer {
+    grid-area: 4 / 1 / 5 / 3;
+    block-size: 5.25rem;
+
+    @container (inline-size <= 51.25rem) {
+        grid-area: 5 / 1 / 6 / 3;
+    }
+}
